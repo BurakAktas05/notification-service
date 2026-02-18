@@ -1,0 +1,8 @@
+### Bildirim Gönder Testi
+POST http://localhost:8080/gonder
+Content-Type: application/json
+
+{
+  "kime": "0532 100 20 30",
+  "mesaj": "Selamlar, bu benim ilk POST isteğim!"
+}
